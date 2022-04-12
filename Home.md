@@ -1,1 +1,1 @@
-Welcome to the KV4S.AR.DSTAR.ircDBB.StationTracking wiki!
+Welcome to the DSTAR.ircDBB.StationTracking wiki!
